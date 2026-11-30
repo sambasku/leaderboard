@@ -3,10 +3,21 @@
   "starts_at": "2026-11-30T00:00:00+07:00",
   "ends_at": "2026-12-07T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-11-29T23:02:40.595Z",
+  "generated_at": "2026-11-30T07:53:05.339Z",
   "entries": [
     {
       "rank": 1,
+      "username": "hairul_mahir",
+      "display_name": "Hairul Mahir",
+      "avatar_url": null,
+      "submitted_points": 15,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 15,
+      "is_verifier": false
+    },
+    {
+      "rank": 2,
       "username": "bang_ngah_khai",
       "display_name": "bang ngah khai",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8M6M8ZKQR4M48TKHTSMFYYH/01M8M6NW3G5YQY23E6ZHNASNAE.webp",
@@ -14,6 +25,17 @@
       "approved_points": 0,
       "verification_points": 0,
       "combined": 11,
+      "is_verifier": false
+    },
+    {
+      "rank": 3,
+      "username": "muhammad",
+      "display_name": "Muhammad",
+      "avatar_url": null,
+      "submitted_points": 5,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 5,
       "is_verifier": false
     }
   ]
