@@ -3,7 +3,7 @@
   "starts_at": "2026-11-30T00:00:00+07:00",
   "ends_at": "2026-12-07T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-11-30T17:59:39.252Z",
+  "generated_at": "2026-12-01T00:00:38.146Z",
   "entries": [
     {
       "rank": 1,
@@ -95,6 +95,17 @@
     },
     {
       "rank": 9,
+      "username": "muhammad_iksan",
+      "display_name": "Muhammad Iksan",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M74FEKZDA04Z9QBS44TR8T11/01M7EBE4W7XAEN2NA9XHPCCHYJ.webp",
+      "submitted_points": 5,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 5,
+      "is_verifier": false
+    },
+    {
+      "rank": 10,
       "username": "sncinema",
       "display_name": "SNCINEMA",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5E0S9F4CNDCX9PTANKPHZ1Q/01M8F772PCQF784QHDF9F7YK87.webp",
@@ -103,6 +114,17 @@
       "verification_points": 0,
       "combined": 5,
       "is_verifier": false
+    },
+    {
+      "rank": 11,
+      "username": "uray_enggar",
+      "display_name": "Uray Enggar",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M4ZJP7NAR1TNP27SCQHAS6BN/01M5EF0ESY0DXZ35Y9FNAA6HM8.webp",
+      "submitted_points": 3,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 5,
+      "is_verifier": true
     }
   ]
 }
