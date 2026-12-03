@@ -3,7 +3,7 @@
   "starts_at": "2026-11-30T00:00:00+07:00",
   "ends_at": "2026-12-07T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-03T02:32:37.733Z",
+  "generated_at": "2026-12-03T08:51:37.319Z",
   "entries": [
     {
       "rank": 1,
@@ -43,10 +43,10 @@
       "username": "syahuri",
       "display_name": "Syahuri",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M6R10N1ZP80XJF38WFZ344YM/01M6SMRC4B146T6KMMVFSGQPCV.webp",
-      "submitted_points": 105,
+      "submitted_points": 115,
       "approved_points": 0,
       "verification_points": 0,
-      "combined": 105,
+      "combined": 115,
       "is_verifier": true
     },
     {
@@ -62,6 +62,17 @@
     },
     {
       "rank": 6,
+      "username": "han_sy",
+      "display_name": "Hanafi",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
+      "submitted_points": 15,
+      "approved_points": 0,
+      "verification_points": 8,
+      "combined": 23,
+      "is_verifier": true
+    },
+    {
+      "rank": 7,
       "username": "bang_ngah_khai",
       "display_name": "bang ngah khai",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8M6M8ZKQR4M48TKHTSMFYYH/01M8M6NW3G5YQY23E6ZHNASNAE.webp",
@@ -70,17 +81,6 @@
       "verification_points": 0,
       "combined": 15,
       "is_verifier": false
-    },
-    {
-      "rank": 7,
-      "username": "han_sy",
-      "display_name": "Hanafi",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
-      "submitted_points": 15,
-      "approved_points": 0,
-      "verification_points": 0,
-      "combined": 15,
-      "is_verifier": true
     },
     {
       "rank": 8,
