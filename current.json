@@ -3,7 +3,7 @@
   "starts_at": "2026-11-30T00:00:00+07:00",
   "ends_at": "2026-12-07T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-03T20:49:36.547Z",
+  "generated_at": "2026-12-04T02:49:38.025Z",
   "entries": [
     {
       "rank": 1,
@@ -73,6 +73,17 @@
     },
     {
       "rank": 7,
+      "username": "zetsu_nara",
+      "display_name": "Suara Netizen",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8EC8PTF9TSVAA10BC7AZJY9/01M8ED2JFTWZYGNCB6F4015TSE.webp",
+      "submitted_points": 15,
+      "approved_points": 6,
+      "verification_points": 0,
+      "combined": 21,
+      "is_verifier": false
+    },
+    {
+      "rank": 8,
       "username": "bang_ngah_khai",
       "display_name": "bang ngah khai",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8M6M8ZKQR4M48TKHTSMFYYH/01M8M6NW3G5YQY23E6ZHNASNAE.webp",
@@ -83,7 +94,7 @@
       "is_verifier": false
     },
     {
-      "rank": 8,
+      "rank": 9,
       "username": "muhammad",
       "display_name": "Muhammad",
       "avatar_url": null,
@@ -94,7 +105,7 @@
       "is_verifier": false
     },
     {
-      "rank": 9,
+      "rank": 10,
       "username": "3ilapolar",
       "display_name": "Nabila Smart People",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M7ZGR9A0NNCNY610498J42WA/01M7ZGZK94FKA11KQWKNXC4RV8.webp",
@@ -105,7 +116,7 @@
       "is_verifier": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "username": "edrihermis2",
       "display_name": "Edri",
       "avatar_url": null,
@@ -116,7 +127,7 @@
       "is_verifier": false
     },
     {
-      "rank": 11,
+      "rank": 12,
       "username": "muhammad_iksan",
       "display_name": "Muhammad Iksan",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M74FEKZDA04Z9QBS44TR8T11/01M7EBE4W7XAEN2NA9XHPCCHYJ.webp",
@@ -127,7 +138,7 @@
       "is_verifier": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "username": "nizamalkap01",
       "display_name": "Nizam",
       "avatar_url": null,
@@ -138,7 +149,7 @@
       "is_verifier": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "username": "aku_dimana",
       "display_name": "Aku Dimana",
       "avatar_url": null,
@@ -146,17 +157,6 @@
       "approved_points": 2,
       "verification_points": 0,
       "combined": 7,
-      "is_verifier": false
-    },
-    {
-      "rank": 14,
-      "username": "zetsu_nara",
-      "display_name": "Suara Netizen",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8EC8PTF9TSVAA10BC7AZJY9/01M8ED2JFTWZYGNCB6F4015TSE.webp",
-      "submitted_points": 0,
-      "approved_points": 6,
-      "verification_points": 0,
-      "combined": 6,
       "is_verifier": false
     },
     {
