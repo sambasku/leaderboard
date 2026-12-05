@@ -3,7 +3,7 @@
   "starts_at": "2026-11-30T00:00:00+07:00",
   "ends_at": "2026-12-07T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-05T00:54:37.258Z",
+  "generated_at": "2026-12-05T06:54:37.439Z",
   "entries": [
     {
       "rank": 1,
@@ -62,17 +62,28 @@
     },
     {
       "rank": 6,
-      "username": "zetsu_nara",
-      "display_name": "Suara Netizen",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8EC8PTF9TSVAA10BC7AZJY9/01M8ED2JFTWZYGNCB6F4015TSE.webp",
-      "submitted_points": 15,
-      "approved_points": 12,
+      "username": "yanzz_12",
+      "display_name": "Yanzz 12",
+      "avatar_url": null,
+      "submitted_points": 35,
+      "approved_points": 0,
       "verification_points": 0,
-      "combined": 27,
+      "combined": 35,
       "is_verifier": false
     },
     {
       "rank": 7,
+      "username": "zetsu_nara",
+      "display_name": "Suara Netizen",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8EC8PTF9TSVAA10BC7AZJY9/01M8ED2JFTWZYGNCB6F4015TSE.webp",
+      "submitted_points": 18,
+      "approved_points": 12,
+      "verification_points": 0,
+      "combined": 30,
+      "is_verifier": false
+    },
+    {
+      "rank": 8,
       "username": "han_sy",
       "display_name": "Hanafi",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
@@ -83,7 +94,7 @@
       "is_verifier": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "username": "bang_ngah_khai",
       "display_name": "bang ngah khai",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8M6M8ZKQR4M48TKHTSMFYYH/01M8M6NW3G5YQY23E6ZHNASNAE.webp",
@@ -94,7 +105,7 @@
       "is_verifier": false
     },
     {
-      "rank": 9,
+      "rank": 10,
       "username": "muhammad",
       "display_name": "Muhammad",
       "avatar_url": null,
@@ -105,7 +116,7 @@
       "is_verifier": false
     },
     {
-      "rank": 10,
+      "rank": 11,
       "username": "3ilapolar",
       "display_name": "Nabila Smart People",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M7ZGR9A0NNCNY610498J42WA/01M7ZGZK94FKA11KQWKNXC4RV8.webp",
@@ -116,7 +127,7 @@
       "is_verifier": true
     },
     {
-      "rank": 11,
+      "rank": 12,
       "username": "edrihermis2",
       "display_name": "Edri",
       "avatar_url": null,
@@ -127,7 +138,7 @@
       "is_verifier": false
     },
     {
-      "rank": 12,
+      "rank": 13,
       "username": "muhammad_iksan",
       "display_name": "Muhammad Iksan",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M74FEKZDA04Z9QBS44TR8T11/01M7EBE4W7XAEN2NA9XHPCCHYJ.webp",
@@ -138,7 +149,7 @@
       "is_verifier": false
     },
     {
-      "rank": 13,
+      "rank": 14,
       "username": "nizamalkap01",
       "display_name": "Nizam",
       "avatar_url": null,
@@ -149,7 +160,7 @@
       "is_verifier": false
     },
     {
-      "rank": 14,
+      "rank": 15,
       "username": "aku_dimana",
       "display_name": "Aku Dimana",
       "avatar_url": null,
@@ -160,7 +171,7 @@
       "is_verifier": false
     },
     {
-      "rank": 15,
+      "rank": 16,
       "username": "fikri_sabrani",
       "display_name": "FIKRI SABRANI",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M8FY4T65HNDDZ87Y59TQAFFZ/01M8FYFQ4B8R8X9MEA37Q2401B.webp",
@@ -171,7 +182,7 @@
       "is_verifier": false
     },
     {
-      "rank": 16,
+      "rank": 17,
       "username": "sncinema",
       "display_name": "SNCINEMA",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5E0S9F4CNDCX9PTANKPHZ1Q/01M8F772PCQF784QHDF9F7YK87.webp",
@@ -182,7 +193,7 @@
       "is_verifier": false
     },
     {
-      "rank": 17,
+      "rank": 18,
       "username": "uray_enggar",
       "display_name": "Uray Enggar",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M4ZJP7NAR1TNP27SCQHAS6BN/01M5EF0ESY0DXZ35Y9FNAA6HM8.webp",
@@ -193,7 +204,7 @@
       "is_verifier": true
     },
     {
-      "rank": 18,
+      "rank": 19,
       "username": "bahasesambas",
       "display_name": "Bahase Sambas Official Facebook",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5GMY5E8D499ZFKG7T6F52TW/01M7Q1MBHCG6C0VP7CWXGC0SJR.webp",
@@ -204,7 +215,7 @@
       "is_verifier": true
     },
     {
-      "rank": 19,
+      "rank": 20,
       "username": "jumadi",
       "display_name": "jumadi",
       "avatar_url": null,
