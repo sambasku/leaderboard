@@ -3,7 +3,7 @@
   "starts_at": "2026-12-07T00:00:00+07:00",
   "ends_at": "2026-12-14T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-10T13:34:38.223Z",
+  "generated_at": "2026-12-10T19:35:37.712Z",
   "entries": [
     {
       "rank": 1,
@@ -23,8 +23,8 @@
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01M8C4XW7QHV7NGA1BKESA4CTY.webp",
       "submitted_points": 121,
       "approved_points": 34,
-      "verification_points": 10,
-      "combined": 165,
+      "verification_points": 12,
+      "combined": 167,
       "is_verifier": true
     },
     {
