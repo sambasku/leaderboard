@@ -3,7 +3,7 @@
   "starts_at": "2026-12-07T00:00:00+07:00",
   "ends_at": "2026-12-14T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-12T03:06:36.988Z",
+  "generated_at": "2026-12-12T09:06:37.484Z",
   "entries": [
     {
       "rank": 1,
@@ -40,6 +40,17 @@
     },
     {
       "rank": 4,
+      "username": "warta_dirgantara",
+      "display_name": "Warta Dirgantara",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M88WR1P2AZPCBXA11BH56SGP/01M8VDDM8YZQQ526YQDB1AX94V.webp",
+      "submitted_points": 15,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 17,
+      "is_verifier": false
+    },
+    {
+      "rank": 5,
       "username": "uray_enggar",
       "display_name": "Uray Enggar",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M4ZJP7NAR1TNP27SCQHAS6BN/01M5EF0ESY0DXZ35Y9FNAA6HM8.webp",
@@ -50,7 +61,7 @@
       "is_verifier": true
     },
     {
-      "rank": 5,
+      "rank": 6,
       "username": "xyera_v2",
       "display_name": "Xyera V2",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5082VHDR6R8XY22658ZSGK4/01M57ERC7VG2GZW40B6HNMMFY0.webp",
@@ -61,7 +72,7 @@
       "is_verifier": true
     },
     {
-      "rank": 6,
+      "rank": 7,
       "username": "ruli_jawai",
       "display_name": "Ruli Jawai",
       "avatar_url": null,
@@ -72,7 +83,7 @@
       "is_verifier": true
     },
     {
-      "rank": 7,
+      "rank": 8,
       "username": "arsa_irfandi",
       "display_name": "Arsa Irfandi",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3VE0N7EC6E7B8ZNDTRHK4QG/01M3YY5MTRNRRF49TPH6K6GPB5.webp",
@@ -81,17 +92,6 @@
       "verification_points": 0,
       "combined": 5,
       "is_verifier": true
-    },
-    {
-      "rank": 8,
-      "username": "warta_dirgantara",
-      "display_name": "Warta Dirgantara",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M88WR1P2AZPCBXA11BH56SGP/01M8VDDM8YZQQ526YQDB1AX94V.webp",
-      "submitted_points": 5,
-      "approved_points": 0,
-      "verification_points": 0,
-      "combined": 5,
-      "is_verifier": false
     },
     {
       "rank": 9,
