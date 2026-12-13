@@ -3,7 +3,7 @@
   "starts_at": "2026-12-07T00:00:00+07:00",
   "ends_at": "2026-12-14T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-13T02:18:38.192Z",
+  "generated_at": "2026-12-13T09:01:38.092Z",
   "entries": [
     {
       "rank": 1,
@@ -73,6 +73,17 @@
     },
     {
       "rank": 7,
+      "username": "waldi_3gp",
+      "display_name": "Waldi 3gp",
+      "avatar_url": null,
+      "submitted_points": 5,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 7,
+      "is_verifier": false
+    },
+    {
+      "rank": 8,
       "username": "ruli_jawai",
       "display_name": "Ruli Jawai",
       "avatar_url": null,
@@ -83,7 +94,7 @@
       "is_verifier": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "username": "arsa_irfandi",
       "display_name": "Arsa Irfandi",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3VE0N7EC6E7B8ZNDTRHK4QG/01M3YY5MTRNRRF49TPH6K6GPB5.webp",
@@ -92,17 +103,6 @@
       "verification_points": 0,
       "combined": 5,
       "is_verifier": true
-    },
-    {
-      "rank": 9,
-      "username": "waldi_3gp",
-      "display_name": "Waldi 3gp",
-      "avatar_url": null,
-      "submitted_points": 5,
-      "approved_points": 0,
-      "verification_points": 0,
-      "combined": 5,
-      "is_verifier": false
     },
     {
       "rank": 10,
