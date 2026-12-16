@@ -3,17 +3,17 @@
   "starts_at": "2026-12-14T00:00:00+07:00",
   "ends_at": "2026-12-21T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-16T04:34:38.237Z",
+  "generated_at": "2026-12-16T11:47:37.397Z",
   "entries": [
     {
       "rank": 1,
       "username": "arraman_112",
       "display_name": "Arman",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01M8C4XW7QHV7NGA1BKESA4CTY.webp",
-      "submitted_points": 32,
-      "approved_points": 8,
-      "verification_points": 0,
-      "combined": 40,
+      "submitted_points": 40,
+      "approved_points": 10,
+      "verification_points": 2,
+      "combined": 52,
       "is_verifier": true
     },
     {
@@ -40,6 +40,17 @@
     },
     {
       "rank": 4,
+      "username": "someoneboy17",
+      "display_name": "Nanda",
+      "avatar_url": null,
+      "submitted_points": 5,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 7,
+      "is_verifier": false
+    },
+    {
+      "rank": 5,
       "username": "arsa_irfandi",
       "display_name": "Arsa Irfandi",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3VE0N7EC6E7B8ZNDTRHK4QG/01M3YY5MTRNRRF49TPH6K6GPB5.webp",
@@ -50,7 +61,18 @@
       "is_verifier": true
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "username": "han_sy",
+      "display_name": "Hanafi",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
+      "submitted_points": 3,
+      "approved_points": 2,
+      "verification_points": 0,
+      "combined": 5,
+      "is_verifier": true
+    },
+    {
+      "rank": 7,
       "username": "monoko",
       "display_name": "Mono Koko",
       "avatar_url": null,
