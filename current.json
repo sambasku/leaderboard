@@ -3,7 +3,7 @@
   "starts_at": "2026-12-14T00:00:00+07:00",
   "ends_at": "2026-12-21T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-17T02:15:37.645Z",
+  "generated_at": "2026-12-17T08:30:23.737Z",
   "entries": [
     {
       "rank": 1,
@@ -95,6 +95,17 @@
     },
     {
       "rank": 9,
+      "username": "arafi_rafi",
+      "display_name": "ARAFI",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5KCH9SD7QMG42SB55PJDSZG/01M8M2CWEZK0DJBZ0VJ4MVYPMK.webp",
+      "submitted_points": 5,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 5,
+      "is_verifier": false
+    },
+    {
+      "rank": 10,
       "username": "han_sy",
       "display_name": "Hanafi",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
@@ -105,7 +116,7 @@
       "is_verifier": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "username": "monoko",
       "display_name": "Mono Koko",
       "avatar_url": null,
