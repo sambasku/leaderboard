@@ -3,17 +3,17 @@
   "starts_at": "2026-12-14T00:00:00+07:00",
   "ends_at": "2026-12-21T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-17T08:30:23.737Z",
+  "generated_at": "2026-12-18T00:00:27.171Z",
   "entries": [
     {
       "rank": 1,
       "username": "arraman_112",
       "display_name": "Arman",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01M8C4XW7QHV7NGA1BKESA4CTY.webp",
-      "submitted_points": 40,
+      "submitted_points": 45,
       "approved_points": 10,
       "verification_points": 2,
-      "combined": 52,
+      "combined": 57,
       "is_verifier": true
     },
     {
