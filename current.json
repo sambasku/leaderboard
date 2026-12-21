@@ -3,7 +3,7 @@
   "starts_at": "2026-12-21T00:00:00+07:00",
   "ends_at": "2026-12-28T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-21T13:15:21.841Z",
+  "generated_at": "2026-12-21T19:15:22.542Z",
   "entries": [
     {
       "rank": 1,
@@ -25,6 +25,28 @@
       "approved_points": 2,
       "verification_points": 0,
       "combined": 7,
+      "is_verifier": false
+    },
+    {
+      "rank": 3,
+      "username": "arraman_112",
+      "display_name": "Arman",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01MA6Y2BR73HW6GZ58QTABNPRV.webp",
+      "submitted_points": 5,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 5,
+      "is_verifier": true
+    },
+    {
+      "rank": 4,
+      "username": "erik_2426",
+      "display_name": "Erik 2426",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MACNHNVK7A0Z0YRJJE9FGVT9/01MACNP38JG8Z5N9MPVS25V6DW.webp",
+      "submitted_points": 5,
+      "approved_points": 0,
+      "verification_points": 0,
+      "combined": 5,
       "is_verifier": false
     }
   ]
