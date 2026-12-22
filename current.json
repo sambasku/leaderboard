@@ -3,10 +3,21 @@
   "starts_at": "2026-12-21T00:00:00+07:00",
   "ends_at": "2026-12-28T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-21T19:15:22.542Z",
+  "generated_at": "2026-12-22T12:00:31.275Z",
   "entries": [
     {
       "rank": 1,
+      "username": "fihazar",
+      "display_name": "Fihazar",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MADZ0N80SJR1C4M3GKHTNJYF/01MADZFCCBADM60NN2KATYTC9J.webp",
+      "submitted_points": 33,
+      "approved_points": 12,
+      "verification_points": 0,
+      "combined": 45,
+      "is_verifier": false
+    },
+    {
+      "rank": 2,
       "username": "peng_pi",
       "display_name": "Peng Pi",
       "avatar_url": null,
@@ -17,7 +28,7 @@
       "is_verifier": false
     },
     {
-      "rank": 2,
+      "rank": 3,
       "username": "rais_lalang",
       "display_name": "Rais Lalang",
       "avatar_url": null,
@@ -28,7 +39,7 @@
       "is_verifier": false
     },
     {
-      "rank": 3,
+      "rank": 4,
       "username": "arraman_112",
       "display_name": "Arman",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01MA6Y2BR73HW6GZ58QTABNPRV.webp",
@@ -39,7 +50,7 @@
       "is_verifier": true
     },
     {
-      "rank": 4,
+      "rank": 5,
       "username": "erik_2426",
       "display_name": "Erik 2426",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MACNHNVK7A0Z0YRJJE9FGVT9/01MACNP38JG8Z5N9MPVS25V6DW.webp",
