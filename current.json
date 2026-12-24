@@ -3,21 +3,32 @@
   "starts_at": "2026-12-21T00:00:00+07:00",
   "ends_at": "2026-12-28T00:00:00+07:00",
   "finalized": false,
-  "generated_at": "2026-12-23T18:30:26.557Z",
+  "generated_at": "2026-12-24T17:15:22.175Z",
   "entries": [
     {
       "rank": 1,
-      "username": "han_sy",
-      "display_name": "Hanafi",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
-      "submitted_points": 15,
-      "approved_points": 0,
-      "verification_points": 114,
-      "combined": 129,
-      "is_verifier": true
+      "username": "someoneboy17",
+      "display_name": "Nanda",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M9YYSQG9NCW2NYFANWHVNT9P/01MAKA8B9W1K4H20MNKKJJXFPS.webp",
+      "submitted_points": 150,
+      "approved_points": 42,
+      "verification_points": 0,
+      "combined": 192,
+      "is_verifier": false
     },
     {
       "rank": 2,
+      "username": "han_sy",
+      "display_name": "Hanafi",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3M3KS4GZTJDH6T3121QHSTC/01M4JVCJ0XCVT43NPMAWQNPGKA.webp",
+      "submitted_points": 25,
+      "approved_points": 0,
+      "verification_points": 124,
+      "combined": 149,
+      "is_verifier": true
+    },
+    {
+      "rank": 3,
       "username": "hairul_mahir",
       "display_name": "Hairul Mahir Achmad Sood",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M5DDGHHA3EC8HGFNAPCH8JY5/01M8NRZQV7G3HDHHKSK7S9SJ49.webp",
@@ -28,7 +39,29 @@
       "is_verifier": false
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "username": "jumadi",
+      "display_name": "jumadi",
+      "avatar_url": null,
+      "submitted_points": 0,
+      "approved_points": 94,
+      "verification_points": 0,
+      "combined": 94,
+      "is_verifier": false
+    },
+    {
+      "rank": 5,
+      "username": "ahooii",
+      "display_name": "wisnu",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MA2BPBMPQNPJ28MX3656M3VK/01MAM0JTP9CVAA11VJN35TAPMR.webp",
+      "submitted_points": 45,
+      "approved_points": 12,
+      "verification_points": 0,
+      "combined": 57,
+      "is_verifier": false
+    },
+    {
+      "rank": 6,
       "username": "fihazar",
       "display_name": "Fihazar",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MADZ0N80SJR1C4M3GKHTNJYF/01MADZFCCBADM60NN2KATYTC9J.webp",
@@ -39,18 +72,51 @@
       "is_verifier": false
     },
     {
-      "rank": 4,
+      "rank": 7,
       "username": "syahuri",
       "display_name": "Syahuri",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M6R10N1ZP80XJF38WFZ344YM/01M6SMRC4B146T6KMMVFSGQPCV.webp",
-      "submitted_points": 28,
-      "approved_points": 2,
+      "submitted_points": 41,
+      "approved_points": 4,
       "verification_points": 0,
-      "combined": 30,
+      "combined": 45,
       "is_verifier": true
     },
     {
-      "rank": 5,
+      "rank": 8,
+      "username": "baim_baim_google",
+      "display_name": "Baim yang sagek aksi",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M6FQ1354657J35JAYKQKG2HN/01M8SZVA848HWAR150RXTB0RVF.webp",
+      "submitted_points": 5,
+      "approved_points": 38,
+      "verification_points": 0,
+      "combined": 43,
+      "is_verifier": false
+    },
+    {
+      "rank": 9,
+      "username": "endry_jak",
+      "display_name": "Endry Jak",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MABSHYQWTG23FNGA0J05CJZP/01MABSPMN9GZAZXY66GM44QDAV.webp",
+      "submitted_points": 20,
+      "approved_points": 6,
+      "verification_points": 0,
+      "combined": 26,
+      "is_verifier": false
+    },
+    {
+      "rank": 10,
+      "username": "riswan",
+      "display_name": "Riswan",
+      "avatar_url": null,
+      "submitted_points": 10,
+      "approved_points": 4,
+      "verification_points": 0,
+      "combined": 14,
+      "is_verifier": false
+    },
+    {
+      "rank": 11,
       "username": "muhammad_iklil_zaki",
       "display_name": "Muhammad Iklil Zaki",
       "avatar_url": null,
@@ -61,7 +127,7 @@
       "is_verifier": false
     },
     {
-      "rank": 6,
+      "rank": 12,
       "username": "peng_pi",
       "display_name": "Peng Pi",
       "avatar_url": null,
@@ -72,7 +138,18 @@
       "is_verifier": false
     },
     {
-      "rank": 7,
+      "rank": 13,
+      "username": "uray_enggar",
+      "display_name": "Uray Enggar",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M4ZJP7NAR1TNP27SCQHAS6BN/01M5EF0ESY0DXZ35Y9FNAA6HM8.webp",
+      "submitted_points": 3,
+      "approved_points": 2,
+      "verification_points": 4,
+      "combined": 9,
+      "is_verifier": true
+    },
+    {
+      "rank": 14,
       "username": "p41_d1",
       "display_name": "P41_D1",
       "avatar_url": null,
@@ -83,18 +160,7 @@
       "is_verifier": false
     },
     {
-      "rank": 8,
-      "username": "endry_jak",
-      "display_name": "Endry Jak",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MABSHYQWTG23FNGA0J05CJZP/01MABSPMN9GZAZXY66GM44QDAV.webp",
-      "submitted_points": 5,
-      "approved_points": 2,
-      "verification_points": 0,
-      "combined": 7,
-      "is_verifier": false
-    },
-    {
-      "rank": 9,
+      "rank": 15,
       "username": "rais_lalang",
       "display_name": "Rais Lalang",
       "avatar_url": null,
@@ -105,7 +171,7 @@
       "is_verifier": false
     },
     {
-      "rank": 10,
+      "rank": 16,
       "username": "muhammad",
       "display_name": "Muhammad",
       "avatar_url": null,
@@ -116,7 +182,7 @@
       "is_verifier": false
     },
     {
-      "rank": 11,
+      "rank": 17,
       "username": "arraman_112",
       "display_name": "Arman",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M77STXTM7TRWRW3CRSQ97DEA/01MA6Y2BR73HW6GZ58QTABNPRV.webp",
@@ -127,10 +193,10 @@
       "is_verifier": true
     },
     {
-      "rank": 12,
-      "username": "baim_baim_google",
-      "display_name": "Baim yang sagek aksi",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M6FQ1354657J35JAYKQKG2HN/01M8SZVA848HWAR150RXTB0RVF.webp",
+      "rank": 18,
+      "username": "diki124",
+      "display_name": "Diki",
+      "avatar_url": null,
       "submitted_points": 5,
       "approved_points": 0,
       "verification_points": 0,
@@ -138,7 +204,7 @@
       "is_verifier": false
     },
     {
-      "rank": 13,
+      "rank": 19,
       "username": "erik_2426",
       "display_name": "Erik 2426",
       "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01MACNHNVK7A0Z0YRJJE9FGVT9/01MACNP38JG8Z5N9MPVS25V6DW.webp",
@@ -149,7 +215,7 @@
       "is_verifier": false
     },
     {
-      "rank": 14,
+      "rank": 20,
       "username": "nazrul_m.nazrul",
       "display_name": "Nazrul M.nazrul",
       "avatar_url": null,
@@ -160,7 +226,18 @@
       "is_verifier": false
     },
     {
-      "rank": 15,
+      "rank": 21,
+      "username": "arsa_irfandi",
+      "display_name": "Arsa Irfandi",
+      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3VE0N7EC6E7B8ZNDTRHK4QG/01M3YY5MTRNRRF49TPH6K6GPB5.webp",
+      "submitted_points": 0,
+      "approved_points": 0,
+      "verification_points": 4,
+      "combined": 4,
+      "is_verifier": true
+    },
+    {
+      "rank": 22,
       "username": "apfrisa_frisa",
       "display_name": "Apfrisa Frisa",
       "avatar_url": null,
@@ -169,28 +246,6 @@
       "verification_points": 0,
       "combined": 3,
       "is_verifier": false
-    },
-    {
-      "rank": 16,
-      "username": "arsa_irfandi",
-      "display_name": "Arsa Irfandi",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M3VE0N7EC6E7B8ZNDTRHK4QG/01M3YY5MTRNRRF49TPH6K6GPB5.webp",
-      "submitted_points": 0,
-      "approved_points": 0,
-      "verification_points": 2,
-      "combined": 2,
-      "is_verifier": true
-    },
-    {
-      "rank": 17,
-      "username": "uray_enggar",
-      "display_name": "Uray Enggar",
-      "avatar_url": "https://cdn.jsdelivr.net/gh/sambasku/images@main/assets/avatars/01M4ZJP7NAR1TNP27SCQHAS6BN/01M5EF0ESY0DXZ35Y9FNAA6HM8.webp",
-      "submitted_points": 0,
-      "approved_points": 0,
-      "verification_points": 2,
-      "combined": 2,
-      "is_verifier": true
     }
   ]
 }
